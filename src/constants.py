@@ -4,6 +4,7 @@ from pathlib import Path
 
 # Directory structure
 ASSETS_DIR = Path(__file__).parents[1] / "assets"
+BACKGROUNDS_DIR = ASSETS_DIR / "backgrounds"
 
 # Display
 SCREEN_WIDTH = 960

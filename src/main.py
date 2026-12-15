@@ -11,6 +11,7 @@ def main() -> None:
     screen = pygame.display.set_mode((constants.SCREEN_WIDTH, constants.SCREEN_HEIGHT))
     clock = pygame.time.Clock()
     running = True
+    background = pygame.image.load(constants.BACKGROUNDS_DIR / "stars1.png")
 
     while running:
         # Poll for events
@@ -19,7 +20,7 @@ def main() -> None:
                 running = False
 
         # Game rendering
-        screen.fill("black")
+        screen.blit(background)
 
         # Display latest render
         pygame.display.flip()
@@ -28,7 +29,6 @@ def main() -> None:
         clock.tick(constants.FPS)
 
     pygame.quit()
-    print(constants.ASSET_DIR)
 
 
 if __name__ == "__main__":
